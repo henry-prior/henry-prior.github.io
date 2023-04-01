@@ -1,4 +1,7 @@
-# Emergence & GeoGuessr
+---
+Title: "Emergence & GeoGuessr"
+Date: 2023-03-31
+---
 
 In a [recent episode of Dwarkesh Patel's podcast](https://youtu.be/Yf1o0TQzry8?t=452), Ilya Sutskever made a pithy statement about the relationship between next-token prediction and complex reasoning: "predicting the next token well means that you understand the underlying reality that led to the creation of that token."
 

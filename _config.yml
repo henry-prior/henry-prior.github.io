@@ -4,6 +4,7 @@ email: henrygprior@gmail.com
 url: https://henry-prior.github.io
 description: > # description of the site (multiple lines allowed)
   I'm currently an engineer at Gauntlet working on reducing risk in decentralized markets through simulation.
+
   I've previously worked on explainability and fairness in machine learning, and time series forecasting.
 
 permalink: /:slug.html
@@ -22,7 +23,7 @@ kramdown:
 
 
 theme_config:
-  appearance: "auto" # can be "light", "dark" or "auto"
+  appearance: "light" # can be "light", "dark" or "auto"
   back_home_text: ".." # customize text for homepage link in post layout
   date_format: "%Y-%m-%d" # customize how date is formatted
   show_description: true # show blog description in home page
