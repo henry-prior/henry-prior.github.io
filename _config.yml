@@ -3,7 +3,7 @@ author: Henry Prior
 email: henrygprior@gmail.com
 url: https://henry-prior.github.io
 description: > # description of the site (multiple lines allowed)
-  I'm currently an engineer at [Gauntlet](https://gauntlet.network/) working on reducing risk in decentralized markets through simulation.
+  I'm currently an engineer at Gauntlet working on reducing risk in decentralized markets through simulation.
   I've previously worked on explainability and fairness in machine learning, and time series forecasting.
 
 permalink: /:slug.html

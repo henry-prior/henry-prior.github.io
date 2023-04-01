@@ -2,17 +2,15 @@
 # https://github.com/riggraz/no-style-please#customize-the-menu
 
 entries:
-  - title: info
+  - title: Info
     url: false
     entries:
-      - title: more about me, reach out! 
-        url: false
       - title: github
         url: https://github.com/henry-prior
-      - title: henry-prior@cims.nyu.edu
+      - title: henrygprior@gmail.com
         url: false
 
-  - title: thoughts
+  - title: Thoughts
     post_list: true
     url: false
     entries: true
