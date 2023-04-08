@@ -47,7 +47,9 @@ date: 2023-04-08
   border-radius: 5px;
   position: absolute;
   top: -10px;
-  left: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
 }
 </style>
 
@@ -62,12 +64,10 @@ date: 2023-04-08
 
 <script>
 function getRandomColor() {
-  const letters = '0123456789ABCDEF';
-  let color = '#';
-  for (let i = 0; i < 6; i++) {
-    color += letters[Math.floor(Math.random() * 16)];
-  }
-  return color;
+    const hue = Math.floor(Math.random() * 360);
+    const saturation = 100;
+    const lightness = 50;
+    return `hsl(${hue}, ${saturation}%, ${lightness}%)`;
 }
 
 document.addEventListener("DOMContentLoaded", function() {
