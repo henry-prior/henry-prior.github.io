@@ -7,6 +7,8 @@ entries:
     entries:
       - title: GitHub
         url: https://github.com/henry-prior
+      - title: Twitter
+        url: https://www.twitter.com/priorupdates
       - title: henrygprior (gmail)
         url: false
 

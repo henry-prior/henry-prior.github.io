@@ -9,7 +9,7 @@ The emergence of capabilities in large models has been a recent topic of interes
 
 Researchers and the public alike continue to be impressed with and [concerned by](https://futureoflife.org/open-letter/pause-giant-ai-experiments/) the capabilities of these models, much of which has been sparked by the recent GPT-4 launch. Yet, the conversation around the extent of positive and negative impacts achievable with current model architectures and training procedures remains unclear.
 
-I'd like to present the strategies of human expert GeoGuessr players as support for Ilya's claim that next-token prediction sufficient for surpassing human performance. I find this to be a compelling example of how performance above a certain threshold requires complex reasoning that extends beyond the ostensible simplicity of the prediction task. If this claim is indeed accurate, I believe it necessitates expanded research on understanding emergent capabilities to allow for safe and predictable outcomes for large-scale releases of future models.
+I'd like to present the strategies of human expert GeoGuessr players as support for Ilya's claim that next-token prediction is sufficient for surpassing human performance. I find this to be a compelling example of how performance above a certain threshold requires complex reasoning that extends beyond the ostensible simplicity of the prediction task. If this claim is indeed accurate, I believe it necessitates expanded research on understanding emergent capabilities to allow for safe and predictable outcomes for large-scale releases of future models.
 
 ### What is GeoGuessr?
 
@@ -25,7 +25,7 @@ But how can a human make such accurate predictions? More specifically, what kind
 
 ### Flies on the Camera: Features, not Bugs
 
-In an [interview with Wired](https://youtu.be/0p5Eb4OSZCs), Rainbolt discusses various techniques and "features" he uses to make predictions. Most of these are what you might expect: utility poles, license plates, road markings, road quality, vegitation, soil, etc.
+In an [interview with Wired](https://youtu.be/0p5Eb4OSZCs), Rainbolt discusses various techniques and "features" he uses to make predictions. Most of these are what you might expect: utility poles, license plates, road markings, road quality, vegetation, soil, etc.
 
 Focusing on these features alone frames the GeoGuessr problem as merely "predicting location based on an image." While not incorrect, this leaves out an important aspect of the game: the process of generating Google StreetView itself!
 
