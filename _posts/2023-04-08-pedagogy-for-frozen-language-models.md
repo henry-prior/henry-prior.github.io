@@ -9,9 +9,10 @@ date: 2023-04-08
   max-width: 600px;
   background-color: #ffffff;
   border-radius: 10px;
-  padding: 20px;
+  padding: 30px 20px 20px 40px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   position: relative;
+  display: inline-block;
 }
 
 .chat-bubble-single {
@@ -20,7 +21,11 @@ date: 2023-04-08
 
 .chat-bubble-double {
   width: calc(50% - 20px);
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
 }
+
 
 .highlight {
   background-color: #ffeb3b;
@@ -48,7 +53,7 @@ date: 2023-04-08
 
 .annotation-text {
   position: absolute;
-  left: -10px;
+  left: -20px;
   top: 50%;
   transform: translateY(-50%);
   white-space: nowrap;
@@ -80,7 +85,6 @@ date: 2023-04-08
     <div class="chat-bubble">
       <p class="text">I'd like to <span class="highlight">generate visualizations</span> for a blog post I'm writing about language models. The text will be in dialogue format and should allow for annotation and highlighting.</p>
     </div>
-    <!-- ... (the rest of the HTML code for the first chat bubble) ... -->
   </div>
   <div class="chat-bubble chat-bubble-double">
   <div class="title-bubble" id="title-bubble">Title</div>
@@ -102,29 +106,37 @@ function getRandomColor() {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-  const annotationLine = document.getElementById("annotation-line");
-  const annotationText = document.getElementById("annotation-text");
-  const titleBubble = document.getElementById("title-bubble");
-  const highlightedElements = document.querySelectorAll(".highlight");
+  const chatBubbles = document.querySelectorAll(".chat-bubble");
 
-  const randomColor = getRandomColor();
-  titleBubble.style.backgroundColor = randomColor;
-  highlightedElements.forEach(element => {
-    element.style.backgroundColor = randomColor;
-  });
-  annotationLine.style.backgroundColor = randomColor;
-  annotationText.style.color = randomColor;
+  chatBubbles.forEach(chatBubble => {
+    const randomColor = getRandomColor();
 
-  annotatedElement.addEventListener("mouseenter", () => {
-    const annotationText = annotatedElement.getAttribute("data-annotation");
-    annotationBox.innerHTML = annotationText;
-    annotationBox.style.display = "block";
-  });
+    const titleBubble = chatBubble.querySelector(".title-bubble");
+    titleBubble.style.backgroundColor = randomColor;
 
-  annotatedElement.addEventListener("mouseleave", () => {
-    annotationBox.style.display = "none";
+    const highlightedElements = chatBubble.querySelectorAll(".highlight");
+    highlightedElements.forEach(element => {
+      element.style.backgroundColor = randomColor;
+    });
+
+    const annotationLine = chatBubble.querySelector(".annotation-line");
+    annotationLine.style.backgroundColor = randomColor;
+
+    const annotationText = chatBubble.querySelector(".annotation-text");
+    annotationText.style.color = randomColor;
+
+    const annotatedElement = chatBubble.querySelector(".annotate");
+    annotatedElement.addEventListener("mouseenter", () => {
+      const annotationTextContent = annotatedElement.getAttribute("data-annotation");
+      annotationText.innerHTML = annotationTextContent;
+    });
+
+    annotatedElement.addEventListener("mouseleave", () => {
+      annotationText.innerHTML = "";
+    });
   });
 });
+
 
 </script>
 
