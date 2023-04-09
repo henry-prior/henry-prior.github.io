@@ -8,8 +8,6 @@ date: 2023-04-08
 .chat-bubble {
   max-width: 600px;
   background-color: #ffffff;
-  border-radius: 10px;
-  padding: 30px 20px 20px 40px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   position: relative;
   display: inline-block;
@@ -75,25 +73,6 @@ date: 2023-04-08
     <div class="chat-bubble">
       <p class="text">I'd like to <span class="highlight">generate visualizations</span> for a blog post I'm writing about language models. The text will be in dialogue format and should allow for annotation and highlighting.</p>
     </div>
-</div>
-
-<div class="chat-bubble-container">
-  <div class="chat-bubble chat-bubble-double">
-  <div class="title-bubble" id="title-bubble">Title</div>
-  <div class="annotation-line" id="annotation-line"></div>
-  <div class="annotation-text" id="annotation-text">Testing annotation</div>
-    <div class="chat-bubble">
-      <p class="text">I'd like to <span class="highlight">generate visualizations</span> for a blog post I'm writing about language models. The text will be in dialogue format and should allow for annotation and highlighting.</p>
-    </div>
-  </div>
-  <div class="chat-bubble chat-bubble-double">
-  <div class="title-bubble" id="title-bubble">Title</div>
-  <div class="annotation-line" id="annotation-line"></div>
-  <div class="annotation-text" id="annotation-text">Testing annotation</div>
-    <div class="chat-bubble">
-      <p class="text">I'd like to <span class="highlight">generate visualizations</span> for a blog post I'm writing about language models. The text will be in dialogue format and should allow for annotation and highlighting.</p>
-    </div>
-  </div>
 </div>
 
 
